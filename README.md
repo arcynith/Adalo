@@ -8,6 +8,18 @@ Adalo adalah aplikasi musik untuk memutar dan mengelola lagu favorit kamu, terse
 
 ---
 
+## Preview
+
+| Home | Discover |
+|------|----------|
+| ![home](images/preview/home.png) | ![discover](images/preview/discover.png) |
+
+| Library | Other |
+|---------|-------|
+| ![library](images/preview/library.png) | ![other](images/preview/other.png) |
+
+---
+
 ## Fitur
 
 - Streaming musik langsung dari server
